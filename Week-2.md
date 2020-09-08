@@ -26,9 +26,16 @@ Helemaal geen.
 # Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Sinds de vorige stand-up heb ik een persoonlijke vragenlijst gemaakt met daarop volgend een intervieuw gehouden (2x) 
+Ook hebben we met het groepje een gezamelijke versie gemaakt en allemaal tot slot een persoonlijke sjabloon.
+
 **Wat ga je vandaag doen?**
 
+Vandaag gaan we een groeps sjabloon maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee, ik verwacht geen obstakels.
 
 
 # Dylan
