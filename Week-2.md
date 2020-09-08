@@ -1,5 +1,5 @@
 # Dinsdag
-# Naam
+# Quinten
 **Wat heb je sinds de vorige stand-up gedaan? **
 
 **Wat ga je vandaag doen? **
@@ -7,7 +7,7 @@
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam
+# Nick
 **Wat heb je sinds de vorige stand-up gedaan? **
 
 **Wat ga je vandaag doen? **
@@ -15,7 +15,7 @@
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam
+# Dylan
 **Wat heb je sinds de vorige stand-up gedaan? **
 
 **Wat ga je vandaag doen? **
