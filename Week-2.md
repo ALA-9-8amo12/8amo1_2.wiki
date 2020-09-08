@@ -40,11 +40,14 @@ Nee, ik verwacht geen obstakels.
 
 # Dylan
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Persoonlijke vragenlijst gemaakt.
+Interview gehouden.
+2e keer interview gehouden
 **Wat ga je vandaag doen?**
-
+Behoefte analyse
+Groeps sjabloon
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee
 
 # Donderdag
 # Naam
