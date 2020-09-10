@@ -55,19 +55,12 @@ Nee
 # Quinten
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-Groeps sjabloon was afgemaakt. 
-
-Persoonlijke behoefte analyse gemaakt. 
+Groeps sjabloon was afgemaakt en de persoonlijke behoefte analyse is gemaakt. 
 
 **Wat ga je vandaag doen?**
 
-Behoefte analyse controleren met word (was zonder word gemaakt)
-
-gezamelijke behoefte analyse maken
-
-Persoonlijk plan van aanpak maken
-
-Beginnen met gezamelijk plan van aanpak en we moeten ook nog de takenlijst invullen.
+Behoefte analyse controleren met word (was zonder word gemaakt).
+Verder moeten we een gezamelijke behoefte analyse maken, een persoonlijk plan van aanpak maken, beginnen met gezamelijk plan van aanpak en we moeten ook nog de takenlijst invullen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
