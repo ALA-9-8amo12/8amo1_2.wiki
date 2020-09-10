@@ -58,14 +58,17 @@ Nee
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam
+# NICK
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Ik heb een behoefte analyse gemaakt en ik heb een groeps sjabloon gemaakt (de groep in iedergeval)
+
 **Wat ga je vandaag doen?**
+Plan van aanpak invidueel en groepsversie inleveren
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-
+Ja, ik verwacht dta ons groepje vandaag niet compleet is en dat zou erg zonde zijn. Als we compleet zijn kan er geen probleem zijn.
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
