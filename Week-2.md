@@ -6,6 +6,8 @@ Vragenlijst persoonlijk afgemaakt.
 
 Vragenlijst gezamelijk afgemaakt samen met de rest van het groepje.
 
+Sjabloon persoonlijk afgemaakt
+
 Interview gehouden.
 
 Vragen aangepast.
@@ -50,13 +52,26 @@ Groeps sjabloon
 Nee
 
 # Donderdag
-# Naam
+# Quinten
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+Groeps sjabloon was afgemaakt. 
+
+Persoonlijke behoefte analyse gemaakt. 
+
+**Wat ga je vandaag doen?**
+
+Behoefte analyse controleren met word (was zonder word gemaakt)
+
+gezamelijke behoefte analyse maken
+
+Persoonlijk plan van aanpak maken
+
+Beginnen met gezamelijk plan van aanpak en we moeten ook nog de takenlijst invullen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Ik verwacht geen obstakels zolang iedereen er maar bij is.
 
 # NICK
 **Wat heb je sinds de vorige stand-up gedaan?**
