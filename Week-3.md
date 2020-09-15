@@ -23,9 +23,10 @@ Een groepsversie maken van het plan met aanpak
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 Nee, als iedereen er is gaat het goed komen.
-# Naam
+# Dylan
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Plan van aanpak persoonlijk
 **Wat ga je vandaag doen?**
-
+Plan van aanpak gezamelijk
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
