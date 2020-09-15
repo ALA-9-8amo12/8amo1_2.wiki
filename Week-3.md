@@ -2,12 +2,15 @@
 
 # Quinten
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 PVA gemaakt
 
 **Wat ga je vandaag doen?**
+
 Groeps versie PVA maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 Nee hoor.
 
 # Nick
