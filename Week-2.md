@@ -45,9 +45,11 @@ Nee, ik verwacht geen obstakels.
 Persoonlijke vragenlijst gemaakt.
 Interview gehouden.
 2e keer interview gehouden
+
 **Wat ga je vandaag doen?**
 Behoefte analyse
 Groeps sjabloon
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
 
