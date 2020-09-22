@@ -14,12 +14,13 @@ Functioneel ontwerp persoonlijk en vervolgens beginnen aan de gezamelijke versie
 Nee
 
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Nick
+Gezamelijke en persoonlijke plan van aanpak gemaakt
 
 **Wat ga je vandaag doen?**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+gezamelijke en inviduele functionele ontwerp maken
+Ik verwacht geen problemen
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
