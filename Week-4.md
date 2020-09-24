@@ -38,12 +38,18 @@ Gezamelijk functioneel ontwerp maken
 
 Ik verwacht geen problemen
 
-# Naam
+# Quinten
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Bezig geweest met  het FO. Vastgelopen op de use cases
 
 **Wat ga je vandaag doen?**
 
+FO afronden, kennis verversen over use cases
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht dat ik wel wat moeite ga krijgen met de use cases, maar er moeten voldoende middelen zijn waar ik dit mee op kan lossen.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
