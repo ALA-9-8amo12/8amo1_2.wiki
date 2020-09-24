@@ -31,12 +31,12 @@ Ik verwacht geen problemen
 
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Nick
+Functioneel ontwerp gemaakt
 
-**Wat ga je vandaag doen? **
+Gezamelijk functioneel ontwerp maken
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen problemen
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
