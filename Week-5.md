@@ -1,19 +1,30 @@
 # Donderdag
 
 # Nick
+**Wat heb je sinds de vorige stand-up gedaan?**
 
 Ik heb mijn TO gemaakt maar die kan nog wat verbetering krijgen.
-**Vandaag de groepsversie TO maken en mijn inviduele af maken **
 
+**Wat ga je vandaag doen?**
 
-**Nee als iedereen zijn werk af heeft dan zijn er geen obstakels**
-
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
+Vandaag de groepsversie TO maken en mijn inviduele af maken 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee als iedereen zijn werk af heeft dan zijn er geen obstakels
+
+# Quinten
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+FO afgerond, begin gemaakt met TO
+
+**Wat ga je vandaag doen?**
+
+TO afronden en groepsversie maken
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Niet direct, nee
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
