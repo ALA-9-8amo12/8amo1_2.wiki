@@ -1,6 +1,8 @@
 # Donderdag
 
 # Nick
+
+Ik heb mijn TO gemaakt maar die kan nog wat verbetering krijgen.
 **Vandaag de groepsversie TO maken en mijn inviduele af maken **
 
 
