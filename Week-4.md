@@ -24,13 +24,12 @@ Ik verwacht geen problemen
 
 # Dylan
 **Wat heb je sinds de vorige stand-up gedaan?**
-
 Plan van aanpak gemaakt
+
 **Wat ga je vandaag doen?**
-
 Functioneel ontwerp maken
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
 
 # Donderdag
@@ -55,9 +54,12 @@ FO afronden, kennis verversen over use cases
 
 Ik verwacht dat ik wel wat moeite ga krijgen met de use cases, maar er moeten voldoende middelen zijn waar ik dit mee op kan lossen.
 
-# Naam
+# Dylan
 **Wat heb je sinds de vorige stand-up gedaan?**
+aan functioneel ontwerp gewerkt
 
 **Wat ga je vandaag doen?**
+functioneel ontwerp afronden
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
