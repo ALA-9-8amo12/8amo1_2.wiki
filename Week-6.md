@@ -2,11 +2,13 @@
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
+Mijn TO verbeterd
 
 **Wat ga je vandaag doen?**
+TO groepsversie maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ja, als iedereen nou hun TO af heeft dan kunnen we het maken anders niet.
 # Quinten
 
 **Wat heb je sinds de vorige stand-up gedaan?**
