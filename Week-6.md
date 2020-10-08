@@ -1,6 +1,6 @@
 # Dinsdag
 
-# Naam
+# Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
 Mijn TO verbeterd
 
