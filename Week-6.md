@@ -33,18 +33,29 @@ Heb zelf wel een beetje moeite met de TO, maar zo te zien de rest van de groep o
 # Donderdag
 
 # Nick
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
+
 Eigenlijk niet heel veel was vooral met andere vakken bezig
-**Wat ga je vandaag doen? **
+
+**Wat ga je vandaag doen?**
+
 Ontwikkelomgeving maken want had mijn TO al af
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 Ik verwacht geen problemen met deze opdracht.
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Quinten
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+Mijn TO gemaakt maar best wel verpest blijkbaar.
+
+**Wat ga je vandaag doen?**
+
+Mijn ERD van mijn TO maken aan de hand van mijn eerder gemaakte UML lessen zodat het voldoet aan de benodigde kwaliteit
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht dat ik wel even moeite ga hebben met het ERD, maar ik zou er wel uit moeten komen
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
