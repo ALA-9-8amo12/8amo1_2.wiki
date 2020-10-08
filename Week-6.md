@@ -32,13 +32,13 @@ Heb zelf wel een beetje moeite met de TO, maar zo te zien de rest van de groep o
 
 # Donderdag
 
-# Naam
+# Nick
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Eigenlijk niet heel veel was vooral met andere vakken bezig
 **Wat ga je vandaag doen? **
-
+Ontwikkelomgeving maken want had mijn TO al af
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ik verwacht geen problemen met deze opdracht.
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
