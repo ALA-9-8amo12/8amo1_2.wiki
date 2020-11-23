@@ -16,13 +16,19 @@ Nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** Nee
 
-## Naam
+## Quinten
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Vrij weinig vanwege een niet werkende laptop
 
 **Wat ga je vandaag doen?**
 
+Nieuwe laptop gebruiksklaar maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Niet echt nee
 
 # Donderdag
 ## Dylan
@@ -42,9 +48,16 @@ Nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** Nee
 
-## Naam
+## Quinten
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Niet bijzonder veel. Ik heb wel de nieuwe laptop grotendeels klaar gemaakt.
 
 **Wat ga je vandaag doen?**
 
+beginnen aan het splash screen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Niet echt, ziet er makkelijk uit
