@@ -16,9 +16,16 @@ Kijken hoe alles werkt met zen allen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ja de realtime database is moeilijker dan verwacht daar gaan we donderdag mee verder.
 
-## Naam
+## Quinten
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Gekeken naar de splash screen, maar android studio werkte nog niet dus kwam niet ver
 
 **Wat ga je vandaag doen?**
 
+Android studio fixen en splash screen vandaag afmaken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Helemaal geen
