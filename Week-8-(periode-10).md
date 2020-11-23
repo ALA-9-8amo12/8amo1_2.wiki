@@ -9,12 +9,12 @@ Een nieuwe laptop halen zodat android werkt
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Nick
+**Wat heb je sinds de vorige stand-up gedaan?** Niks helaas
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Heb deze week niks gedaan
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -35,12 +35,12 @@ Dummy menu aanmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Nick
+**Wat heb je sinds de vorige stand-up gedaan?** Nog steeds niks, we liepen een weekje achter
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Niks
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
