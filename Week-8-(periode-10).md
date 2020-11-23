@@ -25,12 +25,15 @@ Nee
 
 
 # Donderdag
-## Naam
+## Dylan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Een laptop gekocht
 
 **Wat ga je vandaag doen?**
+Dummy menu aanmaken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
