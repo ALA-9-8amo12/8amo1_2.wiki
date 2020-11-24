@@ -20,12 +20,12 @@ Kijken hoe alles werkt met zen allen
 
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-Gekeken naar de splash screen, maar android studio werkte nog niet dus kwam niet ver
+Android studio een soort van werkend gekregen met een workaround. Verder was ik begonnen en heb ik al een groot deel van het splashscreen af.
 
 **Wat ga je vandaag doen?**
 
-Android studio fixen en splash screen vandaag afmaken
+Met de groep afstemmen wat nu handig is. We hebben slechts 2 werkende laptops voor de gehele groep.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-Helemaal geen
+Nou ja, niemand is er. Als dit zo zou blijven kan het een probleem worden.
