@@ -1,10 +1,10 @@
 # Maandag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Nick
+**Geprobeerd om de splashscreen te connecten met mijn menu. Dus vooral problemen opgelost die voort kwamen uit demerge**
 
-**Wat ga je vandaag doen?**
+**Verder hier mee**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik verwacht obstakels bij dylan zijn android studio (Niet hem als persoon oke)**
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -27,11 +27,11 @@ Android studio problemen en merge conflicts van de splash screen oplossen
 Ik ben geen expert in het oplossen van conflicts, dus eventueel kan ik wel hulp gebruiken
 # Dinsdag
 ## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Nog steeds veel dingen gedebugged**
 
-**Wat ga je vandaag doen?**
+**Wij gaan proberen om de database connectie te testen en kijken of we data kunnen projecteren?**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ja dat het misschien niet werkt**
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
