@@ -26,7 +26,7 @@ Android studio problemen en merge conflicts van de splash screen oplossen
 
 Ik ben geen expert in het oplossen van conflicts, dus eventueel kan ik wel hulp gebruiken
 # Dinsdag
-## Naam
+## Nick
 **Nog steeds veel dingen gedebugged**
 
 **Wij gaan proberen om de database connectie te testen en kijken of we data kunnen projecteren?**
